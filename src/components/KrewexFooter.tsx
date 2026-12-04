@@ -155,7 +155,7 @@ export default function KrewexFooter() {
         <p>All trademarks are the property of their respective owners.</p>
         <p><strong>All rights reserved © 2026 Krewex Technologies Private Limited.</strong></p>
         <p>Krewex Technologies Private Limited | CIN: U62011UP2026PTC252417 | GSTIN: 09AANCK2265K1Z1</p>
-        <p><a href="https://jobs.krewex.com">Krewex Jobs</a></p>
+        <p><a href="https://jobs.krewex.com">Krewex Jobs</a> | <a href="https://resume.krewex.com">Free Gulf Job CV Maker</a></p>
       </div>
     </div>
 
