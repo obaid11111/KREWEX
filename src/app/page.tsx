@@ -23,12 +23,20 @@ export default function KREWEXLandingPage() {
               priority 
             />
           </div>
-          <a 
-            href="#waitlist-form" 
-            className="bg-[#00CFFF] hover:bg-slate-900 hover:text-white text-slate-900 px-6 py-2.5 font-black uppercase tracking-tight text-sm border-2 border-slate-900 transition-all duration-300 shadow-[4px_4px_0px_rgba(15,23,42,1)] hover:shadow-none hover:translate-y-[4px] hover:translate-x-[4px]"
-          >
-            Investor Access
-          </a>
+          <div className="flex items-center gap-4 sm:gap-6">
+            <a
+              href="https://jobs.krewex.com"
+              className="text-slate-900 hover:text-[#00CFFF] font-black uppercase tracking-tight text-xs sm:text-sm transition-colors"
+            >
+              Krewex Jobs
+            </a>
+            <a 
+              href="#waitlist-form" 
+              className="bg-[#00CFFF] hover:bg-slate-900 hover:text-white text-slate-900 px-6 py-2.5 font-black uppercase tracking-tight text-sm border-2 border-slate-900 transition-all duration-300 shadow-[4px_4px_0px_rgba(15,23,42,1)] hover:shadow-none hover:translate-y-[4px] hover:translate-x-[4px]"
+            >
+              Investor Access
+            </a>
+          </div>
         </div>
       </nav>
 

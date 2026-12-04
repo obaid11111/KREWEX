@@ -52,6 +52,11 @@ export default function KrewexFooter() {
     color: #0f172a;
     font-weight: 900;
   }
+  .krewex-footer-copy a {
+    color: #0f172a;
+    font-weight: 900;
+    text-decoration: underline;
+  }
   .krewex-footer-right {
     display: flex;
     align-items: center;
@@ -149,6 +154,8 @@ export default function KrewexFooter() {
       <div className="krewex-footer-copy">
         <p>All trademarks are the property of their respective owners.</p>
         <p><strong>All rights reserved © 2026 Krewex Technologies Private Limited.</strong></p>
+        <p>Krewex Technologies Private Limited | CIN: U62011UP2026PTC252417 | GSTIN: 09AANCK2265K1Z1</p>
+        <p><a href="https://jobs.krewex.com">Krewex Jobs</a></p>
       </div>
     </div>
 
